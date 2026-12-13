@@ -1,0 +1,145 @@
+[
+ {
+  "n": 419,
+  "q": "(Câu bị cắt ở đầu trang – chỉ thấy các phương án C và D)",
+  "o": {
+   "C": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, không thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra",
+   "D": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra"
+  },
+  "a": "D",
+  "source": "key",
+  "unsure": true
+ },
+ {
+  "n": 420,
+  "q": "Vô ý phạm tội là phạm tội trong những trường hợp sau đây?",
+  "o": {
+   "A": "Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội vì vậy cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được",
+   "B": "Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó",
+   "C": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra",
+   "D": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra"
+  },
+  "a": "B",
+  "source": "key"
+ },
+ {
+  "n": 421,
+  "q": "Cơ sở của trách nhiệm hình sự là:",
+  "o": {
+   "A": "Hành vi được Viện kiểm sát cho phạm tội thì phải chịu trách nhiệm sự",
+   "B": "Có hành vi gây nguy hiểm thì phải chịu trách nhiệm hình sự",
+   "C": "Phạm tội gây thiệt hại vật chất cho người khác phải chịu trách nhiệm hình sự",
+   "D": "Người nào phạm một tội đã được Bộ luật Hình sự quy định mới phải chịu trách nhiệm hình sự"
+  },
+  "a": "D",
+  "source": "key"
+ },
+ {
+  "n": 422,
+  "q": "Đâu là dấu hiệu của tội phạm?",
+  "o": {
+   "A": "hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự",
+   "B": "hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể",
+   "C": "hành vi nguy hiểm do người có năng lực hành vi dân sự thực hiện một cách cố ý hoặc vô ý",
+   "D": "Có hành vi nguy hiểm"
+  },
+  "a": "A",
+  "source": "key"
+ },
+ {
+  "n": 423,
+  "q": "Căn cứ vào tính chất và mức độ nguy hiểm cho xã hội của hành vi phạm tội được quy định trong Bộ luật Hình sự, tội phạm được phân thành mấy loại?",
+  "o": {
+   "A": "03 loại",
+   "B": "04 loại",
+   "C": "05 loại",
+   "D": "06 loại"
+  },
+  "a": "B",
+  "source": "key"
+ },
+ {
+  "n": 424,
+  "q": "Nghĩa vụ người lao động, người sử dụng lao động trong việc giải quyết tranh chấp lao động:",
+  "o": {
+   "A": "Cung cấp đầy đủ tài liệu cho cơ quan có thẩm quyền và thi hành mọi quyết định giải quyết tranh chấp của các cơ quan, tổ chức có thẩm quyền",
+   "B": "Cung cấp đầy đủ tài liệu, thi hành mọi quyết định của cơ quan, tổ chức có thẩm quyền giải quyết tranh chấp",
+   "C": "Cung cấp đầy đủ tài liệu chứng cứ cho cơ quan giải quyết tranh chấp. Thi hành mọi thoả thuận đã đạt, biên bản hoà giải có kết quả, quyết định, bản án đã có hiệu lực",
+   "D": "Cung cấp đầy đủ mọi chứng cứ, tài liệu cho các cơ quan có thẩm quyền, thi hành tốt mọi quyết định giải quyết tranh chấp của cơ quan có thẩm quyền"
+  },
+  "a": "C",
+  "source": "key"
+ },
+ {
+  "n": 425,
+  "q": "Quyền của người lao động, người sử dụng lao động trong việc giải quyết tranh chấp lao động:",
+  "o": {
+   "A": "Tham gia trực tiếp hoặc rút đơn không tham gia giải quyết tranh chấp. Có thể cử người đại diện thay mình tham gia quá trình giải quyết tranh chấp",
+   "B": "Trực tiếp hoặc cử đại diện tham gia giải quyết tranh chấp – Rút đơn, thay đổi nội dung tranh chấp, thay người đại diện",
+   "C": "Trực tiếp tham gia giải quyết tranh chấp hoặc cử đại diện tham gia. Rút đơn không tham gia giải quyết tranh chấp nữa",
+   "D": "Trực tiếp tham gia hoặc cử đại diện tham gia hoặc thay đổi người đại diện hoặc rút đơn không tham gia giải quyết tranh chấp nữa"
+  },
+  "a": "B",
+  "source": "key"
+ },
+ {
+  "n": 426,
+  "q": "Hình thức sa thải người lao động chỉ được áp dụng trong trường hợp nào?",
+  "o": {
+   "A": "Người lao động tự ý bỏ việc không có lý do chính đáng, đang bị xử một hình thức kỷ luật mà tái phạm, trộm cắp, tham ô tài sản của doanh nghiệp",
+   "B": "Trộm cắp, tham ô, tiết lộ bí mật công nghệ – kinh doanh của doanh nghiệp, đang bị kỷ luật chuyển làm việc khác lại tái phạm, tự ý bỏ việc",
+   "C": "Người lao động tự ý bỏ việc 7 ngày 1 tháng, 20 ngày 1 năm không có lý do chính đáng, trộm cắp tham ô, tiết lộ bí mật của doanh nghiệp, đang bị kỷ luật chuyển làm việc khác lại tái phạm",
+   "D": "Người lao động tự ý bỏ việc từ 7 đến 20 ngày không có lý do chính đáng, trộm cắp, tiết lộ bí mật, tái phạm nhiều lần mà không xử"
+  },
+  "a": "C",
+  "source": "key"
+ },
+ {
+  "n": 427,
+  "q": "Người sử dụng lao động có nghĩa vụ gì đối với người lao động cao tuổi làm việc tại cơ sở của mình?",
+  "o": {
+   "A": "Áp dụng chế độ làm việc mềm dẻo trong một năm trước khi nghỉ hưu. Nếu hưu vẫn tiếp tục làm hợp đồng thì ngoài chế độ hợp đồng mới, vẫn hưởng mọi chế độ như khi chưa hưu (trừ lương)",
+   "B": "Áp dụng thì giờ làm việc mềm dẻo trong một năm trước khi nghỉ hưu. Có thể tiếp tục sử dụng những người lưu theo chế độ hợp đồng lao động mới",
+   "C": "Áp dụng chế độ và thời giờ làm việc mềm dẻo, một ngày không làm trọn 8 tiếng, một tuần không làm quá 35 tiếng",
+   "D": "Áp dụng thời giờ làm việc mềm dẻo, một ngày không làm quá 7 tiếng, 1 tuần không làm trọn 5 ngày"
+  },
+  "a": "A",
+  "source": "key"
+ },
+ {
+  "n": 428,
+  "q": "Người sử dụng lao động có nghĩa vụ gì đối với lao động chưa thành niên làm việc ở cơ sở mình?",
+  "o": {
+   "A": "Giao việc phù hợp với sức khoẻ, có sổ theo dõi riêng, một ngày làm việc không quá 7 tiếng",
+   "B": "Lao động chưa thành niên là người chưa đến 18 tuổi nên chỉ được giao 1 số việc theo quy định của Bộ Lao động",
+   "C": "Giao việc phù hợp với sức khoẻ, chỉ giao 1 số việc theo quy định của Bộ Lao động, có sổ theo dõi riêng",
+   "D": "Chỉ được giao công việc theo đúng quy định của Bộ Lao động và có sổ theo dõi riêng"
+  },
+  "a": "A",
+  "source": "key"
+ },
+ {
+  "n": 429,
+  "q": "Theo Luật Lao động, tiền lương của người lao động được trả như thế nào?",
+  "o": {
+   "A": "Do hai bên thoả thuận trong hợp đồng, mức lương không được thấp hơn mức lương tối thiểu do Nhà nước quy định",
+   "B": "Trả theo năng suất lao động, chất lượng, hiệu quả công việc, do hai bên thoả thuận",
+   "C": "Trả theo năng suất, chất lượng, hiệu quả công việc, mức lương không thể thấp hơn mức tối thiểu do Nhà nước quy định",
+   "D": "Theo năng suất, chất lượng, hiệu quả công việc do hai bên thoả thuận trong hợp đồng nhưng không được thấp hơn mức tối thiểu do Nhà nước quy định"
+  },
+  "a": "D",
+  "source": "key"
+ },
+ {
+  "n": 430,
+  "q": "Cách thức giải quyết tranh chấp lao động:",
+  "o": {
+   "A": "Hai bên tự dàn xếp, thương lượng trực tiếp, thông qua trọng tài hoà giải",
+   "B": "Thương lượng trực tiếp, thông qua trọng tài hoà giải, tham gia của công đoàn",
+   "C": "Thương lượng trực tiếp, tham gia của công đoàn, thông qua trọng tài hoà giải",
+   "D": "Thương lượng trực tiếp, tham gia của công đoàn, công khai, khách quan, kịp thời, thông qua trọng tài hoà giải"
+  },
+  "a": "D",
+  "source": "key"
+ }
+]

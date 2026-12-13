@@ -1,0 +1,33 @@
+#include<bits/stdc++.h>
+#define pb(a)            push_back(a)
+#define FOR(i,l,r)       for(int i=l;i<r;i++)
+#define FORX(i,l,r,x)    for(int i=l;i<r;i+=x)
+#define FORD(i,l,r)      for(int i=l;i>=r;i--)
+#define faster()         cin.tie(0); ios_base::sync_with_stdio(false); cout.tie(0);
+using namespace std;
+
+
+int n;
+int M[20][20];
+vector<int> A[1001];
+bool check[1001];
+int res = INT_MAX;
+void DFS(int u, int sum, int par, int count) {
+	if (sum >= res)return;
+	check[u] = true;
+	for (auto x : A[u]) {
+		if (!check[x])DFS(x, sum + M[u][x], u, count + 1);
+		else if (x == 1 && x != par && count == n)res = min(res, sum + M[u][1]);
+	}
+	check[u] = false;
+}
+
+int main() {
+	faster();
+	cin >> n;
+	FOR(i, 1, n + 1)FOR(j, 1, n + 1)cin >> M[i][j];
+	FOR(i, 1, n + 1)FOR(j, 1, n + 1) if (i != j) A[i].pb(j);
+	DFS(1, 0, 0, 1);
+	cout << res << endl;
+}
+

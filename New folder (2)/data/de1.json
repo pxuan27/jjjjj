@@ -1,0 +1,998 @@
+[
+  {
+    "n": 1,
+    "q": "Nhà nước do giai cấp thống trị lập nên để bảo vệ quyền và lợi ích của giai cấp mình là quan điểm của học thuyết?",
+    "o": {
+      "A": "Mác - Lênin",
+      "B": "Thần học",
+      "C": "Gia trưởng",
+      "D": "Khế ước xã hội"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 2,
+    "q": "Theo quan điểm của chủ nghĩa Mác-Lênin thì nguyên nhân chủ yếu làm xuất hiện Nhà nước là?",
+    "o": {
+      "A": "Do có sự phân hóa lao động trong xã hội",
+      "B": "Do có sự phân hóa giai cấp và đấu tranh giai cấp trong xã hội",
+      "C": "Do địa hình, khí hậu không thuận lợi nên con người phải hợp sức lại để phát triển sản xuất",
+      "D": "Do các thành viên trong xã hội lập ra"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 3,
+    "q": "Nhà nước chưa ra đời trong hình thái kinh tế - xã hội nào sau đây?",
+    "o": {
+      "A": "Hình thái kinh tế - xã hội Công xã nguyên thủy",
+      "B": "Hình thái kinh tế - xã hội Cộng sản nguyên thủy",
+      "C": "Hình thái kinh tế - xã hội Cộng sản chủ nghĩa",
+      "D": "Hình thái kinh tế - xã hội Chiếm hữu nô lệ"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 4,
+    "q": "Nước nào sau đây có hình thức cấu trúc nhà nước liên bang?",
+    "o": {
+      "A": "Việt Nam",
+      "B": "Pháp",
+      "C": "Nga",
+      "D": "Xingapo"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 5,
+    "q": "Nhà nước nào sau đây có hình thức cấu trúc là nhà nước đơn nhất?",
+    "o": {
+      "A": "Mêxicô",
+      "B": "Thụy Sĩ",
+      "C": "Việt Nam",
+      "D": "Nga"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 6,
+    "q": "Nhà nước CHXHCN Việt Nam có hình thức cấu trúc là?",
+    "o": {
+      "A": "Nhà nước đơn nhất",
+      "B": "Nhà nước liên bang",
+      "C": "Nhà nước liên minh",
+      "D": "Nhà nước độc tài"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 7,
+    "q": "Nhà nước nào sau đây có hình thức chính thể cộng hòa tổng thống?",
+    "o": {
+      "A": "Đức",
+      "B": "Ấn Độ",
+      "C": "Anh",
+      "D": "Tất cả đều sai"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 8,
+    "q": "Nhà nước là hiện tượng xã hội mang tính lịch sử, đây là khẳng định về nguồn gốc của nhà nước theo quan điểm của...?",
+    "o": {
+      "A": "Aristote",
+      "B": "J.J.Rousseau",
+      "C": "Plato",
+      "D": "Chủ nghĩa Mác-Lênin"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 9,
+    "q": "Tổ chức thị tộc trong xã hội Cộng sản nguyên thủy là?",
+    "o": {
+      "A": "Một tổ chức kinh tế",
+      "B": "Một tập đoàn người có cùng quan hệ huyết thống",
+      "C": "Một xã hội độc lập",
+      "D": "Một đơn vị độc lập"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 10,
+    "q": "Kiểu nhà nước đầu tiên trong lịch sử xã hội loài người là?",
+    "o": {
+      "A": "Nhà nước cộng sản nguyên thủy",
+      "B": "Nhà nước phong kiến",
+      "C": "Nhà nước chủ nô",
+      "D": "Nhà nước tư sản"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 11,
+    "q": "Quyền hành pháp được hiểu là?",
+    "o": {
+      "A": "Quyền ban hành và triển khai thực hiện pháp luật",
+      "B": "Quyền ban hành pháp luật",
+      "C": "Quyền tổ chức thực hiện pháp luật",
+      "D": "Quyền bảo vệ pháp luật"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 12,
+    "q": "Tổ chức nào có quyền phân chia lãnh thổ thành các đơn vị hành chính?",
+    "o": {
+      "A": "Đảng cộng sản",
+      "B": "Mặt trận Tổ quốc",
+      "C": "Công đoàn",
+      "D": "Nhà nước"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 13,
+    "q": "Kiểu nhà nước mà trong đó giai cấp thống trị chiếm đa số trong xã hội là...",
+    "o": {
+      "A": "Chủ nô",
+      "B": "Phong kiến",
+      "C": "Tư sản",
+      "D": "Xã hội chủ nghĩa"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 14,
+    "q": "Cách thức và trình tự thành lập ra các cơ quan quyền lực tối cao của nhà nước, đó là",
+    "o": {
+      "A": "Hình thức chính thể",
+      "B": "Hình thức cấu trúc nhà nước",
+      "C": "Chế độ chính trị",
+      "D": "Hình thức nhà nước"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 15,
+    "q": "Người ở độ tuổi phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng là...",
+    "o": {
+      "A": "từ đủ 14 đến dưới 16",
+      "B": "từ 14 đến đủ 16",
+      "C": "từ đủ 16 đến dưới 18",
+      "D": "từ 16 đến đủ 18"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 16,
+    "q": "Trách nhiệm pháp lý được áp dụng đối với người vi phạm pháp luật nhằm...",
+    "o": {
+      "A": "giáo dục, răn đe, hành hạ",
+      "B": "buộc chủ thể vi phạm pháp luật chấm dứt hành vi trái pháp luật",
+      "C": "xử phạt hành chính",
+      "D": "phạt tù hoặc tử hình"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 17,
+    "q": "Vi phạm pháp luật hành chính là hành vi vi phạm pháp luật, xâm phạm tới...",
+    "o": {
+      "A": "quan hệ xã hội và quan hệ kinh tế",
+      "B": "các quy tắc quản lý nhà nước",
+      "C": "các điều luật và các quan hệ hành chính",
+      "D": "quan hệ xã hội và quan hệ hành chính"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 18,
+    "q": "Nhà nước nào sau đây có chính thể cộng hòa đại nghị?",
+    "o": {
+      "A": "Đức",
+      "B": "Bồ Đào Nha",
+      "C": "Hoa Kỳ",
+      "D": "Việt Nam"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 19,
+    "q": "Nhà nước quân chủ hạn chế (quân chủ lập hiến) là nhà nước...?",
+    "o": {
+      "A": "Quyền lực nhà nước tối cao thuộc về một cơ quan tập thể và được hình thành theo phương thức thừa kế thừa kế và một cơ quan nhà nước khác",
+      "B": "Quyền lực nhà nước tối cao thuộc về một cơ quan tập thể do bầu cử mà ra",
+      "C": "Quyền lực nhà nước được phân chia cho người đứng đầu nhà nước theo phương thức thừa kế",
+      "D": "Quyền lực nhà nước thuộc về một tập thể gồm những người quý tộc và được hình thành do thừa kế"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 20,
+    "q": "Trong nhà nước quân chủ chuyên chế thì...",
+    "o": {
+      "A": "Quyền lực nhà nước tối cao thuộc về một cơ quan tập thể và do bầu cử mà ra",
+      "B": "Quyền lực nhà nước tối cao thuộc về một người và được hình thành do bầu cử",
+      "C": "Quyền lực nhà nước thuộc về một người và được hình thành theo phương thức thừa kế",
+      "D": "Quyền lực nhà nước thuộc về một tập thể, được hình thành theo phương thức thừa kế"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 21,
+    "q": "Nhà nước quân chủ là nhà nước...",
+    "o": {
+      "A": "Quyền lực nhà nước tối cao tập trung vào người đứng đầu nhà nước và được hình thành do bầu cử",
+      "B": "Quyền lực nhà nước tối cao thuộc về người đứng đầu nhà nước hay thuộc về một tập thể, và được hình thành do bầu cử",
+      "C": "Quyền lực nhà nước tối cao tập trung toàn bộ hay một phần chủ yếu vào tay người đứng đầu nhà nước theo nguyên tắc thừa kế",
+      "D": "Tất cả đều sai"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 22,
+    "q": "Hình thức cấu trúc nhà nước đơn nhất có đặc điểm...",
+    "o": {
+      "A": "Một hệ thống pháp luật",
+      "B": "Hai hệ thống cơ quan Nhà nước",
+      "C": "Lãnh thổ có chủ quyền riêng",
+      "D": "Hai hệ thống pháp luật"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 23,
+    "q": "Khi nghiên cứu về tổ chức thị tộc thì khẳng định nào sau đây là đúng?",
+    "o": {
+      "A": "Thị tộc là nhà nước trong xã hội Cộng sản nguyên thủy",
+      "B": "Trong thị tộc đã có sự phân công lao động chuyên môn hóa ngành nghề",
+      "C": "Thị tộc là đơn vị kinh tế đầu tiên của xã hội cộng sản nguyên thủy",
+      "D": "Tổ chức thị tộc gắn liền xã hội có giai cấp"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 24,
+    "q": "Chọn phương án đúng nhất: Tính giai cấp của nhà nước thể hiện ở phương diện nào?",
+    "o": {
+      "A": "kinh tế, chính trị, xã hội",
+      "B": "kinh tế, chính trị, tư tưởng",
+      "C": "kinh tế, văn hóa, xã hội",
+      "D": "kinh tế, chính trị, văn hóa"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 25,
+    "q": "Chọn phương án đúng nhất: Pháp luật là...",
+    "o": {
+      "A": "các quy tắc xử sự chung, do nhà nước ban hành hoặc thừa nhận",
+      "B": "các hệ thống chuẩn mực, được quy định trong Hiến pháp, do Nhà nước thừa nhận",
+      "C": "các quy tắc xử sự chung, do nhà nước thừa nhận trên những chuẩn mực của đời sống",
+      "D": "các quy tắc xử sự chung của mọi người, do nhà nước ban hành, được áp dụng ở phạm vi nhất định"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 26,
+    "q": "Theo quan điểm của chủ nghĩa Mác - Lênin về nhà nước thì...",
+    "o": {
+      "A": "Nhà nước là hiện tượng tự nhiên",
+      "B": "Nhà nước là hiện tượng xã hội mang tính lịch sử",
+      "C": "Nhà nước là hiện tượng xã hội tồn tại vĩnh viễn",
+      "D": "Nhà nước là hiện tượng xuất hiện và tồn tại cùng với sự xuất hiện, tồn tại của lịch sử xã hội loài người"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 27,
+    "q": "Hành vi vi phạm các quy tắc, quy chế được xác lập trong một tổ chức, cơ quan, đơn vị là...",
+    "o": {
+      "A": "vi phạm hành chính",
+      "B": "vi phạm dân sự",
+      "C": "vi phạm kỷ luật",
+      "D": "vi phạm hình sự"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 28,
+    "q": "Hình phạt trong pháp luật hình sự của các nước thể hiện \"hậu quả pháp lý\" nặng nề nhất mà chủ thể phải gánh chịu do hành vi vi phạm pháp luật gây ra thể hiện đặc trưng...",
+    "o": {
+      "A": "Tính xác định chặt chẽ về mặt hình thức",
+      "B": "Tính quyền lực, bắt buộc chung",
+      "C": "Tính chủ quan, quy phạm phổ biến",
+      "D": "Tính ý chí chủ quan"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 29,
+    "q": "Chọn phương án đúng nhất: Bản chất của pháp luật Việt Nam thể hiện ở...",
+    "o": {
+      "A": "Tính giai cấp và tính xã hội",
+      "B": "Tính giai cấp và tính chính trị",
+      "C": "Tính xã hội và tính kinh tế",
+      "D": "Tính kinh tế và tính xã hội"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 30,
+    "q": "Pháp luật mang bản chất của xã hội vì...",
+    "o": {
+      "A": "pháp luật là cơ sở đảm bảo an toàn trật tự xã hội",
+      "B": "pháp luật bắt nguồn từ thực tiễn đời sống xã hội",
+      "C": "pháp luật góp phần hoàn chỉnh hệ thống xã hội",
+      "D": "pháp luật đem đến một hệ thống chính trị hoàn chỉnh"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 31,
+    "q": "Khi giải thích về nguồn gốc nhà nước, xem nhà nước là hiện tượng siêu nhiên, vĩnh cửu, đó là quan điểm của...",
+    "o": {
+      "A": "Thuyết Thần học",
+      "B": "Thuyết Gia trưởng",
+      "C": "Thuyết Khế ước xã hội",
+      "D": "Thuyết Bạo lực"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 32,
+    "q": "Khi nghiên cứu về tổ chức thị tộc thì khẳng định nào sau đây là SAI?",
+    "o": {
+      "A": "Thị tộc là đơn vị kinh tế đầu tiên của xã hội cộng sản nguyên thủy",
+      "B": "Trong thị tộc đã hình thành hội đồng thị tộc",
+      "C": "Trong thị tộc đã hình thành các giai cấp khác nhau",
+      "D": "Thị tộc tồn tại gắn liền với nền kinh tế tự nhiên"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 33,
+    "q": "Chọn phương án đúng nhất: Những quy phạm xã hội tồn tại trong xã hội cộng sản nguyên thủy là?",
+    "o": {
+      "A": "Đạo đức, tập quán, pháp luật",
+      "B": "Tập quán, tín điều tôn giáo, luật pháp",
+      "C": "Tín điều tôn giáo, tập quán pháp",
+      "D": "Đạo đức, tập quán, tín điều tôn giáo"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 34,
+    "q": "Hình thức chính thể nào sau đây không tồn tại chức danh Thủ tướng",
+    "o": {
+      "A": "Cộng hòa đại nghị",
+      "B": "Quân chủ lập hiến",
+      "C": "Cộng hòa Tổng thống",
+      "D": "Cộng hòa lưỡng tính (hỗn hợp)"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 35,
+    "q": "Hình thức chính thể cộng hòa dân chủ nhân dân là hình thức chính thể của quốc gia nào sau đây?",
+    "o": {
+      "A": "Việt Nam",
+      "B": "Pháp",
+      "C": "Đức",
+      "D": "Nhật"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 36,
+    "q": "Chọn phương án đúng nhất: Nhà nước Việt Nam đại diện cho lợi ích của...",
+    "o": {
+      "A": "giai cấp công nhân và nhân dân lao động",
+      "B": "giai cấp công dân",
+      "C": "các tầng lớp bị áp bức",
+      "D": "nhân dân lao động"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 37,
+    "q": "Con cái chửi, mắng cha, mẹ thì sẽ bị...",
+    "o": {
+      "A": "dư luận lên án",
+      "B": "vi phạm pháp luật hành chính",
+      "C": "vi phạm pháp luật dân sự",
+      "D": "vi phạm pháp luật hình sự"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 38,
+    "q": "Hình thức cấu trúc của Nhà nước Việt Nam là...",
+    "o": {
+      "A": "Nhà nước đơn nhất",
+      "B": "Nhà nước liên bang",
+      "C": "Nhà nước liên minh",
+      "D": "Tất cả đều đúng"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 39,
+    "q": "Quy định pháp luật về bầu cử của Việt Nam, ngoài các điều kiện khác, muốn tham gia ứng cử, phải:",
+    "o": {
+      "A": "Từ đủ 15 tuổi",
+      "B": "Từ đủ 18 tuổi",
+      "C": "Từ đủ 21 tuổi",
+      "D": "Từ đủ 25 tuổi"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 40,
+    "q": "Chọn phương án đúng nhất: Kiểu nhà nước nào sử dụng phương pháp thuyết phục là chủ yếu để cai trị và quản lý xã hội:",
+    "o": {
+      "A": "Nhà nước XHCN",
+      "B": "Nhà nước tư sản",
+      "C": "Nhà nước phong kiến",
+      "D": "Nhà nước chủ nô"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 41,
+    "q": "Văn bản nào sau đây có hiệu lực cao nhất trong hệ thống pháp luật của Việt Nam?",
+    "o": {
+      "A": "Pháp lệnh",
+      "B": "Luật",
+      "C": "Hiến pháp",
+      "D": "Nghị quyết"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 42,
+    "q": "Chức năng nào dưới đây KHÔNG phải là chức năng chính của Quốc hội?",
+    "o": {
+      "A": "Chức năng lập pháp",
+      "B": "Chức năng giám sát tối cao",
+      "C": "Chức năng quyết định các vấn đề quan trọng của đất nước",
+      "D": "Chức năng công tố"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 43,
+    "q": "Ở Việt Nam, cơ quan thường trực của Quốc hội là:",
+    "o": {
+      "A": "Chính phủ",
+      "B": "Uỷ ban thường vụ Quốc hội",
+      "C": "Hội đồng nhân dân các cấp",
+      "D": "Uỷ ban nhân dân các cấp"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 44,
+    "q": "Nhận định nào SAI khi nói về vai trò của pháp luật?",
+    "o": {
+      "A": "Pháp luật là cơ sở để thiết lập, củng cố và tăng cường quyền lực nhà nước",
+      "B": "Pháp luật là phương tiện để nhà nước quản lí kinh tế, xã hội",
+      "C": "Pháp luật tạo ra môi trường ổn định cho việc thiết lập mối quan hệ giữa các nước",
+      "D": "Pháp luật là phương tiện để nhân dân bảo vệ quyền chính đáng của mình"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 45,
+    "q": "Chọn phương án đúng nhất: Pháp luật là...",
+    "o": {
+      "A": "Hệ thống các văn bản và nghị định do các cấp ban hành và thực hiện",
+      "B": "Những luật và điều luật cụ thể trong thực tế đời sống",
+      "C": "Hệ thống các quy tắc xử sự chung do nhà nước ban hành và được bảo đảm thực hiện bằng quyền lực nhà nước",
+      "D": "Hệ thống các quy tắc xử sự được hình thành theo điều kiện cụ thể của từng địa phương"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 46,
+    "q": "Trong Tuyên ngôn của Đảng Cộng sản, C.Mác và Ph.Ăngghen đã viết: “Pháp luật của các ông chỉ là ý chí của giai cấp các ông được đề lên thành luật, cái ý chí mà nội dung là do các điều kiện sinh hoạt vật chất của giai cấp các ông quyết định”. Đại từ nhân xưng “các ông” trong câu nói trên muốn chỉ ai?",
+    "o": {
+      "A": "Các nhà làm luật",
+      "B": "Quốc hội, nghị viện",
+      "C": "Nhà nước, giai cấp thống trị",
+      "D": "Chính phủ"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 47,
+    "q": "Ưu thế vượt trội của pháp luật so với các quy phạm xã hội khác là?",
+    "o": {
+      "A": "Tính cưỡng chế",
+      "B": "Tính rộng rãi",
+      "C": "Tính xã hội",
+      "D": "Tồn tại trong thời gian dài"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 48,
+    "q": "Cơ quan nào sau đây có thẩm quyền quyết định việc chia, tách đơn vị hành chính cấp tỉnh?",
+    "o": {
+      "A": "Quốc hội",
+      "B": "Chính phủ",
+      "C": "Chủ tịch nước",
+      "D": "Bộ Chính trị"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 49,
+    "q": "Pháp luật có đặc điểm là...",
+    "o": {
+      "A": "Bắt nguồn từ thực tiễn đời sống xã hội",
+      "B": "Vì sự phát triển của xã hội",
+      "C": "Pháp luật có tính quy phạm phổ biến; mang tính quyền lực, bắt buộc chung; có tính xác định chặt chẽ về mặt hình thức",
+      "D": "Mang bản chất giai cấp và bản chất xã hội"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 50,
+    "q": "Bản chất xã hội của pháp luật thể hiện ở...",
+    "o": {
+      "A": "Pháp luật được ban hành vì sự phát triển của xã hội",
+      "B": "Pháp luật phản ánh những nhu cầu, lợi ích của các tầng lớp trong xã hội",
+      "C": "Pháp luật bảo vệ quyền tự do, dân chủ rộng rãi cho nhân dân lao động",
+      "D": "Pháp luật bắt nguồn từ xã hội, do các thành viên của xã hội thực hiện, vì sự phát triển của xã hội"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 51,
+    "q": "Nội dung cơ bản của pháp luật bao gồm...",
+    "o": {
+      "A": "Các chuẩn mực thuộc về đời sống tinh thần, tình cảm của con người",
+      "B": "Quy định các hành vi không được làm",
+      "C": "Quy định các bổn phận của công dân",
+      "D": "Các quy tắc xử sự (việc được làm, việc phải làm, việc không được làm)"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 52,
+    "q": "Trong các quan điểm phi mácxít về nguồn gốc nhà nước thì quan điểm nào được coi là tiến bộ nhất?",
+    "o": {
+      "A": "Quan điểm của thuyết Thần học",
+      "B": "Quan điểm của thuyết Gia trưởng",
+      "C": "Quan điểm của thuyết Khế ước xã hội",
+      "D": "Quan điểm của thuyết Bạo lực"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 53,
+    "q": "Điền từ vào chỗ trống: C.Mác và Ph.Ăngghen đã khái quát hóa quá trình tồn tại, phát triển, thay đổi của xã hội loài người trong thời đại nguyên thủy trải qua..... lần phân công lao động?",
+    "o": {
+      "A": "Hai",
+      "B": "Ba",
+      "C": "Bốn",
+      "D": "Năm"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 54,
+    "q": "Ở Việt Nam, cơ quan nào sau đây có thẩm quyền quyết định đại xá?",
+    "o": {
+      "A": "Quốc hội",
+      "B": "Chính phủ",
+      "C": "Chủ tịch nước",
+      "D": "Thủ tướng Chính phủ"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 55,
+    "q": "Pháp luật công khai quy định về chế độ bóc lột nô lệ, thể hiện sự bất bình đẳng giữa chủ nô và nô lệ, đây là đặc điểm của kiểu pháp luật nào?",
+    "o": {
+      "A": "Pháp luật xã hội chủ nghĩa",
+      "B": "Pháp luật phong kiến",
+      "C": "Pháp luật tư sản",
+      "D": "Pháp luật chủ nô"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 56,
+    "q": "Nhà nước ban hành luật giao thông đường bộ và bắt buộc tất cả mọi người phải tuân theo, không được làm trái. Thể hiện đặc trưng...?",
+    "o": {
+      "A": "Tính quy phạm, phổ biến",
+      "B": "Tính quy định, bắt buộc chung",
+      "C": "Tính xác định chặt chẽ về mặt hình thức",
+      "D": "Tính nhân dân"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 57,
+    "q": "Pháp luật là công cụ bảo vệ lợi ích của....?",
+    "o": {
+      "A": "Tổ chức tôn giáo",
+      "B": "Giai cấp thống trị",
+      "C": "Nhà nước và xã hội",
+      "D": "Nhân dân"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 58,
+    "q": "Tính quy phạm phổ biến là đặc tính của:",
+    "o": {
+      "A": "Pháp luật",
+      "B": "Đạo đức",
+      "C": "Tôn giáo",
+      "D": "Tổ chức xã hội"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 59,
+    "q": "Hình thức pháp luật chủ yếu được áp dụng ở Việt Nam hiện nay là:",
+    "o": {
+      "A": "Văn bản quy phạm pháp luật",
+      "B": "Tập quán pháp",
+      "C": "Án lệ pháp",
+      "D": "Tiền lệ pháp"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 60,
+    "q": "Pháp luật phát sinh và tồn tại trong xã hội:",
+    "o": {
+      "A": "Có nhà nước",
+      "B": "Không có giai cấp",
+      "C": "Không có nhà nước",
+      "D": "Nguyên thủy"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 61,
+    "q": "Pháp luật có thể tác động vào kinh tế theo xu hướng:",
+    "o": {
+      "A": "Tác động tiêu cực",
+      "B": "Tác động tích cực",
+      "C": "Tích cực hoặc tiêu cực",
+      "D": "Tất cả đều sai"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 62,
+    "q": "Pháp luật ghi nhận các quan hệ xã hội chủ yếu và xác định quyền, nghĩa vụ pháp lý của các chủ thể trong quan hệ đó, thể hiện?",
+    "o": {
+      "A": "Chức năng của pháp luật",
+      "B": "Chức năng điều chỉnh các quan hệ xã hội của pháp luật",
+      "C": "Chức năng giáo dục của pháp luật",
+      "D": "Nhiệm vụ của pháp luật"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 63,
+    "q": "Đề cập đến quá trình phát triển, thay đổi của xã hội loài người, nhận định nào sau đây là SAI?",
+    "o": {
+      "A": "Lần phân công lao động thứ nhất: ngành chăn nuôi ra đời",
+      "B": "Lần phân công lao động thứ hai: ngành tiểu thủ công nghiệp ra đời",
+      "C": "Lần phân công lao động thứ ba: ngành thương nghiệp ra đời",
+      "D": "Lần phân công lao động thứ tư: Nhà nước ra đời"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 64,
+    "q": "Pháp luật quy định đẳng cấp trong xã hội và đặc quyền, đặc lợi của địa chủ phong kiến. Đây là đặc trưng của kiểu pháp luật nào?",
+    "o": {
+      "A": "Pháp luật chủ nô",
+      "B": "Pháp luật XHCN",
+      "C": "Pháp luật tư sản",
+      "D": "Pháp luật phong kiến"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 65,
+    "q": "Nội dung nào sau đây phù hợp với tính quy phạm và phổ biến của pháp luật?",
+    "o": {
+      "A": "Phạm vi tác động của quy phạm xã hội rộng hơn so với pháp luật",
+      "B": "Ai cũng cần phải thực hiện theo các tín điều tôn giáo được ban hành",
+      "C": "Cơ quan có quyền ban hành pháp luật thì cũng có quyền không thực hiện pháp luật",
+      "D": "Phạm vi tác động của pháp luật rộng lớn cả về không gian, thời gian và đối tượng áp dụng"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 66,
+    "q": "Ưu thế vượt trội của pháp luật so với các quy phạm xã hội khác là?",
+    "o": {
+      "A": "Tính cưỡng chế",
+      "B": "Tính rộng rãi",
+      "C": "Tính xã hội",
+      "D": "Tồn tại trong thời gian dài"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 67,
+    "q": "Chọn phương án đúng nhất: Hình thức nhà nước thừa nhận một số tập quán lưu truyền trong xã hội và quy định thành cách xử sự chung là hình thức pháp luật nào sau đây?",
+    "o": {
+      "A": "Tập quán pháp",
+      "B": "Văn bản quy phạm pháp luật",
+      "C": "Tiền lệ pháp",
+      "D": "Tiền lệ pháp và tập quán pháp"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 68,
+    "q": "Điền vào chỗ trống, Hồ Chí Minh: “Pháp luật của ta là pháp luật thật sự dân chủ vì nó bảo vệ....... rộng rãi cho nhân dân lao động”.",
+    "o": {
+      "A": "Lợi ích chính đáng",
+      "B": "Quyền và nghĩa vụ",
+      "C": "Quyền tự do, dân chủ",
+      "D": "Quyền và nghĩa vụ cơ bản"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 69,
+    "q": "Bản chất giai cấp của Pháp luật Việt Nam là...",
+    "o": {
+      "A": "Đảm bảo lợi ích của giai cấp công nhân và nhân dân lao động Việt Nam",
+      "B": "Đảm bảo lợi ích của giai cấp lãnh đạo, nhưng giai cấp công nhân và nông dân được tự do dân chủ",
+      "C": "Pháp luật là điều kiện để nhà nước ràng buộc mọi công dân",
+      "D": "Tất cả đều đúng"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 70,
+    "q": "Quy phạm pháp luật là những quy tắc xử sự mang tính bắt buộc thể hiện ý chí của:",
+    "o": {
+      "A": "Nhà nước",
+      "B": "Tổ chức xã hội",
+      "C": "Tổ chức chính trị - xã hội",
+      "D": "Tổ chức kinh tế"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 71,
+    "q": "Nhận định nào sau đây là SAI?",
+    "o": {
+      "A": "Tập quán pháp là hình thức Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội và quy định thành cách xử sự chung, được Nhà nước bảo đảm thực hiện",
+      "B": "Hình thức tập quán pháp được sử dụng nhiều trong Nhà nước xã hội chủ nghĩa",
+      "C": "Văn bản quy phạm pháp luật là hình thức pháp luật tiến bộ nhất",
+      "D": "Hình thức tiền lệ pháp còn gọi là án lệ pháp"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 72,
+    "q": "Trong các hành vi sau đây, hành vi nào phải chịu trách nhiệm về mặt hình sự?",
+    "o": {
+      "A": "Vượt đèn đỏ, gây tai nạn chết người",
+      "B": "Đi ngược chiều",
+      "C": "Tụ tập và gây rối trật tự công cộng",
+      "D": "Cắt trộm cáp điện"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 73,
+    "q": "Nghị định là văn bản quy phạm pháp luật do cơ quan Nhà nước có thẩm quyền ban hành là:",
+    "o": {
+      "A": "Chính phủ",
+      "B": "Uỷ ban thường vụ quốc hội",
+      "C": "Thủ tướng chính phủ",
+      "D": "Chủ tịch nước"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 74,
+    "q": "Bộ phận nào của quy phạm pháp luật nêu lên cách thức xử sự cho chủ thể được làm, không được làm, phải làm:",
+    "o": {
+      "A": "Giả định",
+      "B": "Quy định",
+      "C": "Chế tài",
+      "D": "Tất cả đều sai"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 75,
+    "q": "Trong các nghĩa vụ sau đây nghĩa vụ nào KHÔNG phải là nghĩa vụ pháp lý?",
+    "o": {
+      "A": "Đoàn viên thanh niên phải chấp hành điều lệ của Đoàn",
+      "B": "Người kinh doanh phải thực hiện nghĩa vụ nộp thuế",
+      "C": "Thanh niên đủ 18 tuổi phải thực hiện nghĩa vụ quân sự",
+      "D": "Con cái có nghĩa vụ phụng dưỡng cha mẹ già"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 76,
+    "q": "Hình thức pháp luật này ngày càng được sử dụng rộng rãi ở các quốc gia vì nó khắc phục được những hạn chế của các hình thức pháp luật khác và có tính rõ ràng, cụ thể, được ban hành theo trình tự, thủ tục nhất định, đó là?",
+    "o": {
+      "A": "Tiền lệ pháp",
+      "B": "Tập quán pháp",
+      "C": "Văn bản luật",
+      "D": "Văn bản quy phạm pháp luật"
+    },
+    "a": "D",
+    "source": "ai"
+  },
+  {
+    "n": 77,
+    "q": "Anh A lái xe máy và lưu thông đúng luật. Chị B đi xe đạp không quan sát và bất ngờ băng ngang qua đường làm anh A bị thương (giám định là 10%). Theo bạn trường hợp này xử phạt như thế nào?",
+    "o": {
+      "A": "Cảnh cáo và buộc chị B phải bồi thường thiệt hại cho gia đình anh A",
+      "B": "Cảnh cáo phạt tiền chị B",
+      "C": "Không xử lý chị B vì chị B là người đi xe đạp",
+      "D": "Phạt tù chị B"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 78,
+    "q": "Chọn phương án đúng nhất: Một trong những đặc điểm để phân biệt pháp luật với quy phạm đạo đức là:",
+    "o": {
+      "A": "Pháp luật có tính quyền lực, bắt buộc chung",
+      "B": "Pháp luật có tính quyền lực",
+      "C": "Pháp luật có tính bắt buộc chung",
+      "D": "Pháp luật có tính quy phạm"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 79,
+    "q": "Pháp luật là phương tiện để công dân:",
+    "o": {
+      "A": "Sống tự do, dân chủ",
+      "B": "Thực hiện và bảo vệ quyền, lợi ích hợp pháp của mình",
+      "C": "Quyền con người được tôn trọng và bảo vệ",
+      "D": "Công dân phát triển toàn diện"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 80,
+    "q": "Quản lí bằng pháp luật là phương pháp quản lí...",
+    "o": {
+      "A": "hữu hiệu và phức tạp nhất.",
+      "B": "dân chủ và hiệu quả nhất",
+      "C": "hiệu quả và khó khăn nhất",
+      "D": "dân chủ và cứng rắn nhất"
+    },
+    "a": "B",
+    "source": "ai"
+  },
+  {
+    "n": 81,
+    "q": "Bộ phận đảm bảo cho quy phạm pháp luật được thực hiện nghiêm chỉnh là...?",
+    "o": {
+      "A": "Quy định",
+      "B": "Giả định",
+      "C": "Chế tài",
+      "D": "Quy cách"
+    },
+    "a": "C",
+    "source": "ai"
+  },
+  {
+    "n": 82,
+    "q": "Thời điểm năng lực pháp luật và năng lực hành vi của pháp nhân được nhà nước công nhận là:",
+    "o": {
+      "A": "Cùng một thời điểm",
+      "B": "Năng lực pháp luật được công nhận trước năng lực hành vi",
+      "C": "Năng lực hành vi được công nhận trước năng lực pháp luật",
+      "D": "Tất cả đều đúng"
+    },
+    "a": "A",
+    "source": "ai"
+  },
+  {
+    "n": 83,
+    "q": "Nội dung của quan hệ pháp luật là:",
+    "o": {
+      "A": "Quyền và nghĩa vụ của các chủ thể trong quan hệ pháp luật",
+      "B": "Những giá trị mà các chủ thể quan hệ pháp luật muốn đạt được",
+      "C": "Là các bên tham gia vào quan hệ pháp luật",
+      "D": "Là đối tượng mà các chủ thể quan tâm khi tham gia vào quan hệ pháp luật"
+    },
+    "a": "A",
+    "source": "ai"
+  }
+]
